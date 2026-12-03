@@ -3,7 +3,7 @@
   "description": "知名开源视频号下载工具",
   "homepage": "https://github.com/ltaoo/wx_channels_download/releases",
   "version": {
-    "1.37.0": {
+    "1.38.0": {
       "architecture": {
         "url": "https://github.com/ltaoo/wx_channels_download/releases/download/v261123/wx_video_download_v261123_windows_x86_64.zip",
         "bin": ["wx_video_download.exe"],
