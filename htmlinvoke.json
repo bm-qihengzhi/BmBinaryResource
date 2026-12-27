@@ -3,10 +3,10 @@
   "description": "HtmlInvoke 单文件原生 WebView 窗口工具",
   "homepage": "https://github.com/bm-qihengzhi/HtmlInvoke",
   "version": {
-    "0.1.0": {
+    "0.2.0": {
       "architecture": {
-        "url": "https://github.com/bm-qihengzhi/HtmlInvoke/releases/download/0.1.0/htmlinvoke-v0.1.0-win-x64.zip",
-        "url_cn": "https://www.modelscope.cn/datasets/a89913131/BmBinaryResource/resolve/master/htmlinvoke-v0.1.0-win-x64.zip",
+        "url": "https://github.com/bm-qihengzhi/HtmlInvoke/releases/download/0.2.0/htmlinvoke-v0.2.0-win-x64.zip",
+        "url_cn": "https://www.modelscope.cn/datasets/a89913131/BmBinaryResource/resolve/master/htmlinvoke-v0.2.0-win-x64.zip",
         "bin": ["htmlinvoke.exe"],
         "env_set": true,
         "silent_install": false
