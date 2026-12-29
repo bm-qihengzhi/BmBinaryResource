@@ -1,0 +1,22 @@
+{
+  "name": "cpython",
+  "description": "完整 CPython（免安装解压即用，含 headers/libs/tkinter/venv）",
+  "version": {
+    "3.11.18": {"architecture": {
+      "url_cn": "https://www.modelscope.cn/datasets/a89913131/BmBinaryResource/resolve/master/cpython-3.11.18.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.11.18%2B20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "bin": ["python.exe"], "env_set": false, "silent_install": false}},
+    "3.12.16": {"architecture": {
+      "url_cn": "https://www.modelscope.cn/datasets/a89913131/BmBinaryResource/resolve/master/cpython-3.12.16.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "bin": ["python.exe"], "env_set": false, "silent_install": false}},
+    "3.13.18": {"architecture": {
+      "url_cn": "https://www.modelscope.cn/datasets/a89913131/BmBinaryResource/resolve/master/cpython-3.13.18.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18%2B20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "bin": ["python.exe"], "env_set": false, "silent_install": false}},
+    "3.14.11": {"architecture": {
+      "url_cn": "https://www.modelscope.cn/datasets/a89913131/BmBinaryResource/resolve/master/cpython-3.14.11.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.14.11%2B20261215-x86_64-pc-windows-msvc-install_only_stripped.tar.gz",
+      "bin": ["python.exe"], "env_set": false, "silent_install": false}}
+  }
+}
